@@ -1,0 +1,1 @@
+Nas preferências do firefox (about:config) alterar a propriedade toolkit.legacyUserProfileCustomizations.stylesheets para true
